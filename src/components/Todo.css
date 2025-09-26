@@ -1,0 +1,123 @@
+/* Container to center the app */
+.container {
+    display: flex;
+    margin-top: 0;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Todo app card */
+.todo-app {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #fff;
+    width: 400px;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Heading */
+.todo-app h1 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #333;
+}
+
+/* Row (input + button) */
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* Input box */
+#input-box {
+    flex: 1;
+    padding: 10px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    margin-right: 10px;
+    transition: border 0.3s;
+}
+
+#input-box:focus {
+    border-color: #2575fc;
+}
+
+/* Button */
+button {
+    background: #2575fc;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #1a5ccc;
+}
+
+/* List container */
+#list-container {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* List items */
+#list-container li {
+    background: #f5f5f5;
+    padding: 5px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+}
+
+#list-container :hover {
+    background-color: rgb(229, 209, 213);
+}
+
+/* Completed tasks */
+#list-container li.completed {
+    text-decoration: line-through;
+    color: #888;
+    background: #eaeaea;
+}
+
+#delete-icon {
+    color: red;
+    padding-right: 5px;
+    font-size: xx-large;
+}
+
+#delete-icon:hover{
+   color: rgba(255, 0, 0, 0.559);
+   cursor: pointer;
+}
+
+#edit-icon {
+    color: #1a5ccc;
+    padding-right: 5px;
+    font-size: xx-large;
+}
+#edit-icon:hover{
+    color: #1a5bcc9e;
+    cursor: pointer;
+}
+
+#fetch-btn {
+    width: 40%;
+    margin-bottom: 10px;
+}
